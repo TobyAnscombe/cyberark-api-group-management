@@ -16,7 +16,7 @@
 #     - name: cyberark_api_authentication
 #       src: https://github.com/TobyAnscombe/cyberark-api-management
 #       version: main
-#     - name: cyberark_group_management
+#     - name: cyberark_api_group_management
 #       src: https://github.com/TobyAnscombe/cyberark-api-group-management
 #       version: main
 
@@ -39,9 +39,9 @@
     cyberark_groups:
       - name: "Privilege Cloud Access Approvers"
         description: "Approvers for Privilege Cloud dual-control access requests"
-      - name: "CyberArk Break Glass Access"
+      - name: "Privilege Cloud Break Glass Access"
         description: "Emergency break glass access — full safe permissions, bypasses dual-control"
 
   roles:
     - cyberark_api_authentication
-    - cyberark_group_management
+    - cyberark_api_group_management
