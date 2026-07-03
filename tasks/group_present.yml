@@ -1,7 +1,7 @@
 ---
 - name: Ensure role exists in Identity directory
   uri:
-    url: "https://{{ cyberark_identity_tenant }}.id.cyberark.cloud/Roles/StoreRole"
+    url: "https://{{ cyberark_identity_tenant }}.{{ cyberark_identity_domain }}/Roles/StoreRole"
     method: POST
     headers:
       Authorization: "Bearer {{ cyberark_token }}"

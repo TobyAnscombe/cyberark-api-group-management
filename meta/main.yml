@@ -7,7 +7,7 @@ galaxy_info:
     Ensures CyberArk Privilege Cloud vault groups exist, creating any that are absent.
     Intended as a one-time bootstrap for groups required by cyberark_safe_management.
   license: MIT
-  min_ansible_version: "2.9"
+  min_ansible_version: "2.14"
   platforms:
     - name: EL
       versions: ["8", "9"]

@@ -1,4 +1,4 @@
-# cyberark_group_management
+# cyberark_api_group_management
 
 [![CI](https://github.com/TobyAnscombe/cyberark-api-group-management/actions/workflows/ci.yml/badge.svg)](https://github.com/TobyAnscombe/cyberark-api-group-management/actions/workflows/ci.yml)
 
@@ -32,10 +32,10 @@ Add both roles to your project's `requirements.yml`:
 roles:
   - name: cyberark_api_authentication
     src: https://github.com/TobyAnscombe/cyberark-api-management
-    version: main
-  - name: cyberark_group_management
+    version: v1.0.3
+  - name: cyberark_api_group_management
     src: https://github.com/TobyAnscombe/cyberark-api-group-management
-    version: main
+    version: v1.1.6
 ```
 
 ```bash
@@ -82,7 +82,7 @@ These match the names expected by `cyberark_safe_management`. If you change the 
 
   roles:
     - cyberark_api_authentication
-    - cyberark_group_management
+    - cyberark_api_group_management
 ```
 
 See [`examples/bootstrap.yml`](examples/bootstrap.yml) for the full example.

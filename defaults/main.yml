@@ -2,6 +2,9 @@
 # Required — set in playbook vars; cyberark_token is produced by the cyberark_api_authentication role
 cyberark_identity_tenant: ""
 
+# CyberArk Identity API domain — override for gov cloud/other regions
+cyberark_identity_domain: id.cyberark.cloud
+
 cyberark_validate_certs: true
 
 # ---------------------------------------------------------------------------
