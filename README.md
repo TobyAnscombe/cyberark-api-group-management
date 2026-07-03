@@ -18,7 +18,7 @@ All API calls run `delegate_to: localhost` / `run_once: true`. The role is idemp
 
 ## Requirements
 
-- Ansible 2.9+
+- Ansible 2.14+
 - A CyberArk Privilege Cloud tenant
 - `cyberark_token` set on the play — produced by [`tobyanscombe.cyberark_api_authentication`](https://github.com/TobyAnscombe/cyberark-api-management) or supplied by any other means
 - The service account associated with `cyberark_token` must have **Role Management** rights in CyberArk Identity (Admin Portal → Roles → Administrative Rights)
