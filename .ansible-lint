@@ -7,6 +7,7 @@ offline: true
 
 mock_roles:
   - cyberark_api_authentication
+  - cyberark_api_group_management
 
 skip_list:
   - ignore-errors
