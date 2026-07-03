@@ -32,10 +32,10 @@ Add both roles to your project's `requirements.yml`:
 roles:
   - name: cyberark_api_authentication
     src: https://github.com/TobyAnscombe/cyberark-api-management
-    version: v1.0.3
+    version: v1.1.0
   - name: cyberark_api_group_management
     src: https://github.com/TobyAnscombe/cyberark-api-group-management
-    version: v1.1.6
+    version: v1.2.0
 ```
 
 ```bash
