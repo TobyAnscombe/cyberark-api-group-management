@@ -48,6 +48,7 @@ ansible-galaxy install -r requirements.yml
 |---|---|---|---|
 | `cyberark_identity_tenant` | yes | `""` | CyberArk Identity tenant ID — forms `<tenant>.id.cyberark.cloud` |
 | `cyberark_validate_certs` | no | `true` | Validate TLS certificates |
+| `cyberark_no_log` | no | `true` | Suppress log output on tasks that handle the bearer token. Override to `false` temporarily to debug a failing task. |
 | `cyberark_groups` | no | two default roles (see below) | List of Identity roles to ensure exist |
 
 Each item in `cyberark_groups`:

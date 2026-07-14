@@ -13,7 +13,7 @@
     timeout: 30
     validate_certs: "{{ cyberark_validate_certs }}"
   register: _cyberark_store_role
-  no_log: true
+  no_log: "{{ cyberark_no_log }}"
   run_once: true
   delegate_to: localhost
   failed_when:
