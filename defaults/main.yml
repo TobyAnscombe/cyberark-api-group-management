@@ -7,6 +7,11 @@ cyberark_identity_domain: id.cyberark.cloud
 
 cyberark_validate_certs: true
 
+# Suppresses task output that could contain the bearer token. Override to
+# false temporarily (e.g. -e cyberark_no_log=false) to debug a failing task —
+# never disable it permanently in a committed playbook.
+cyberark_no_log: true
+
 # ---------------------------------------------------------------------------
 # Groups to ensure exist
 # ---------------------------------------------------------------------------
